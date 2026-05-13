@@ -9,3 +9,6 @@ The LCD Menu Design lab interfaces with the following:
 - EduBase Board LEDs (LED0 - LED3)
 - EduBase Board 16x2 Liquid Crystal Display (LCD)
 - PMOD ENC (Rotary Encoder) - [Product Link](https://digilent.com/reference/pmod/pmodenc/reference-manual)
+
+## LCD Menu Live Demonstration 
+(https://drive.google.com/file/d/1E_WEdplW2jZOwL8ys4QGowXEu2UVYKnP/view?usp=drive_link)
